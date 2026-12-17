@@ -1,0 +1,526 @@
+[
+ {
+  "date": "2026-12-20",
+  "tz": "Asia/Singapore",
+  "send": "09:00",
+  "title": "✈️ Day 1 · Sun 20 Dec · Singapore → Calgary",
+  "sleep": "Calgary Airbnb, 65 Savanna Cl NE",
+  "ready": "EVA PNR FGBPWJ, Air Canada 28KBV2",
+  "items": [
+   [
+    "13:15",
+    "EVA Air BR 226 from Singapore T3 to Taipei T2 (lands 17:50)"
+   ],
+   [
+    "23:55",
+    "EVA Air BR 10 to Vancouver, Terminal M (lands 19:35 the same day)"
+   ],
+   [
+    "19:35",
+    "In Vancouver: immigration, customs, collect bags, then check in again for Air Canada"
+   ],
+   [
+    "23:10",
+    "Air Canada AC 8074 to Calgary, seats 17A and 17C"
+   ],
+   [
+    "01:38",
+    "Land in Calgary; taxi to the Airbnb (~15 min). Quiet hours 22:00–08:00"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "tz": "America/Edmonton",
+  "title": "🚗 Day 2 · Mon 21 Dec · Calgary → Canmore",
+  "sleep": "Canmore Airbnb, 1730 Bow Valley Trail",
+  "ready": "Alamo 84831381, driving licence, credit card",
+  "items": [
+   [
+    "Morning",
+    "Sleep in, late breakfast; check out by 11:00"
+   ],
+   [
+    "~10:45",
+    "Taxi to Calgary airport"
+   ],
+   [
+    "11:15",
+    "Pick up the Alamo car: Rental Car Centre, level 3 of the parkade"
+   ],
+   [
+    "11:45",
+    "Drive to Sports Rent, 4424 16 Ave NW (~25 min)"
+   ],
+   [
+    "12:15",
+    "Pick up skis, boots and poles (~CA$202 + tax each)"
+   ],
+   [
+    "13:15",
+    "Drive to Canmore (~1 h); fuel up in Calgary first"
+   ],
+   [
+    "14:30",
+    "Walk Canmore's Main Street; groceries"
+   ],
+   [
+    "16:00",
+    "Check in at the Airbnb (hot tub and pool)"
+   ],
+   [
+    "18:00",
+    "Dinner; optional In Search of Christmas Spirit light walk in Banff"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "tz": "America/Edmonton",
+  "title": "🎿 Day 3 · Tue 22 Dec · Sunshine Village, lesson 1",
+  "sleep": "Canmore Airbnb",
+  "ready": "Sunshine order SSVWS479865, Parks Canada pass",
+  "items": [
+   [
+    "07:45",
+    "Leave Canmore (~30 min to the Sunshine base)"
+   ],
+   [
+    "08:15",
+    "Park"
+   ],
+   [
+    "08:30",
+    "Collect lift tickets: ski school desk, 2nd floor of the Creekside building; gondola up"
+   ],
+   [
+    "By 10:25",
+    "Meet the instructor. ⚠️ Groups leave at 10:30 sharp"
+   ],
+   [
+    "10:30–15:30",
+    "Full-day group lesson for both of you; lunch 12:30–13:30"
+   ],
+   [
+    "16:00",
+    "Gondola down; Banff Upper Hot Springs"
+   ],
+   [
+    "18:30",
+    "Dinner in Banff or Canmore"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "tz": "America/Edmonton",
+  "title": "🎿 Day 4 · Wed 23 Dec · Sunshine Village, lesson 2",
+  "sleep": "Canmore Airbnb",
+  "ready": "Sunshine order SSVWS479868",
+  "items": [
+   [
+    "07:45",
+    "Leave Canmore"
+   ],
+   [
+    "08:15",
+    "Park; collect lift tickets at the Creekside desk; gondola up"
+   ],
+   [
+    "By 10:25",
+    "Meet the instructor"
+   ],
+   [
+    "10:30–15:30",
+    "Second full-day group lesson; lunch 12:30–13:30"
+   ],
+   [
+    "15:30",
+    "Last easy runs together if there's time"
+   ],
+   [
+    "18:00",
+    "Dinner; walk Banff Avenue"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "tz": "America/Edmonton",
+  "title": "🎄 Day 5 · Thu 24 Dec · Lake Louise (Christmas Eve)",
+  "sleep": "Canmore Airbnb",
+  "ready": "Lake Louise order LLSAWS518760",
+  "items": [
+   [
+    "07:30",
+    "Leave Canmore (~50 min)"
+   ],
+   [
+    "08:30",
+    "Arrive early for parking"
+   ],
+   [
+    "09:00",
+    "Ski the Sunny Side beginner area; look out for Santa"
+   ],
+   [
+    "11:30",
+    "Early lunch"
+   ],
+   [
+    "12:30–15:30",
+    "More easy runs"
+   ],
+   [
+    "16:00",
+    "Drive back to Canmore"
+   ],
+   [
+    "18:30",
+    "Christmas Eve dinner"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "tz": "America/Edmonton",
+  "title": "🎁 Day 6 · Fri 25 Dec · Lake Louise (Christmas Day)",
+  "sleep": "Canmore Airbnb",
+  "ready": "Lake Louise order LLSAWS518760",
+  "items": [
+   [
+    "07:30",
+    "Leave Canmore; Christmas Day parking fills up early"
+   ],
+   [
+    "09:00",
+    "Easy blue runs off the Juniper Express chair"
+   ],
+   [
+    "11:30",
+    "Early lunch"
+   ],
+   [
+    "15:30",
+    "Finish skiing; skate on the lake in front of the Château"
+   ],
+   [
+    "18:30",
+    "Christmas dinner (many places closed)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "tz": "America/Edmonton",
+  "title": "✈️ Day 7 · Sat 26 Dec · Norquay → Yellowknife",
+  "sleep": "Yellowknife Airbnb, 19 Gitzel St",
+  "ready": "Agoda 2076266000, Alamo 84831381",
+  "items": [
+   [
+    "07:30",
+    "Check out of the Airbnb; load the car"
+   ],
+   [
+    "08:30",
+    "Drive to Mt. Norquay (~25 min)"
+   ],
+   [
+    "09:00–13:30",
+    "Half day of skiing"
+   ],
+   [
+    "14:00",
+    "Drive to Calgary (~1 h 30 min)"
+   ],
+   [
+    "15:30",
+    "Return the skis at Sports Rent"
+   ],
+   [
+    "16:30",
+    "Refuel, drive to the airport (~30 min)"
+   ],
+   [
+    "~17:30",
+    "Return the Alamo car (due 18:00); check in for WestJet"
+   ],
+   [
+    "20:20",
+    "WestJet WS 855 to Yellowknife (lands 22:45)"
+   ],
+   [
+    "~23:15",
+    "Taxi to the Airbnb (~10 min)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "tz": "America/Edmonton",
+  "send": "09:00",
+  "title": "🌌 Day 8 · Sun 27 Dec · Yellowknife",
+  "sleep": "Yellowknife Airbnb, 19 Gitzel St",
+  "ready": "Klook voucher NPM039633",
+  "items": [
+   [
+    "10:30",
+    "Late breakfast"
+   ],
+   [
+    "Midday",
+    "Husky sledding (if confirmed)"
+   ],
+   [
+    "14:30",
+    "Old Town; Bush Pilots Monument for sunset (~15:00)"
+   ],
+   [
+    "15:30",
+    "Old Town galleries and glassworks"
+   ],
+   [
+    "18:00",
+    "Early dinner, then rest"
+   ],
+   [
+    "21:00",
+    "Pickup for the aurora chase tour with Hysan (~4 h). Dress for –30°C"
+   ],
+   [
+    "~01:00",
+    "Back at the Airbnb"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "tz": "America/Edmonton",
+  "send": "09:00",
+  "title": "🌌 Day 9 · Mon 28 Dec · Yellowknife",
+  "sleep": "Yellowknife Airbnb, 19 Gitzel St",
+  "ready": "GetYourGuide GYGVN2WZWR92",
+  "items": [
+   [
+    "10:30",
+    "Late breakfast"
+   ],
+   [
+    "11:30",
+    "Yellowknife Outdoor Adventures, or husky sledding"
+   ],
+   [
+    "14:30",
+    "NWT Diamond Centre and downtown shops"
+   ],
+   [
+    "18:00",
+    "Early dinner, then rest"
+   ],
+   [
+    "~21:00",
+    "Pickup for the aurora bus tour with Luke Williams (~5 h). Check the voucher for the time"
+   ],
+   [
+    "~02:00",
+    "Back at the Airbnb"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "tz": "America/Edmonton",
+  "send": "08:30",
+  "title": "✈️ Day 10 · Tue 29 Dec · Yellowknife → Vancouver",
+  "sleep": "North Vancouver Airbnb, 409 East 17th St",
+  "ready": "Agoda 2076268038, Alamo 85263743",
+  "items": [
+   [
+    "10:00",
+    "Prince of Wales Northern Heritage Centre"
+   ],
+   [
+    "12:00",
+    "Check out; lunch"
+   ],
+   [
+    "12:45",
+    "Taxi to the airport"
+   ],
+   [
+    "14:15",
+    "WestJet WS 684 to Calgary (lands 16:35)"
+   ],
+   [
+    "17:15",
+    "WestJet WS 123 to Vancouver (lands 18:00). 40 min to connect"
+   ],
+   [
+    "19:30",
+    "Pick up the Alamo car in the airport parkade"
+   ],
+   [
+    "20:00",
+    "Drive to the Airbnb in North Vancouver (~40 min)"
+   ],
+   [
+    "21:00",
+    "Late dinner near Lonsdale Quay or in Gastown/Yaletown"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "tz": "America/Vancouver",
+  "send": "07:30",
+  "title": "🏔️ Day 11 · Wed 30 Dec · Squamish",
+  "sleep": "North Vancouver Airbnb",
+  "ready": "Gondola PDF tickets (order 185866), phone charged",
+  "items": [
+   [
+    "09:45",
+    "Drive the Sea to Sky Highway to Squamish (~45 min)"
+   ],
+   [
+    "10:30",
+    "Check in at Glacier Air, Squamish airport"
+   ],
+   [
+    "11:00",
+    "Glacier Air Tantalus Ice Falls flight"
+   ],
+   [
+    "12:30",
+    "Sea to Sky Gondola, 36800 Hwy 99; scan tickets and ride up"
+   ],
+   [
+    "13:00",
+    "Lunch at the Summit Lodge"
+   ],
+   [
+    "14:00",
+    "Sky Pilot Suspension Bridge and summit trails"
+   ],
+   [
+    "15:30",
+    "Rentals Desk in the Summit Lodge for tour gear"
+   ],
+   [
+    "16:00",
+    "Twilight Forest Tour; sunset ~16:15"
+   ],
+   [
+    "By 18:00",
+    "Last gondola down; drive towards Vancouver"
+   ],
+   [
+    "19:00",
+    "Dinner downtown: Kozak, Ask For Luigi, Joe Fortes or Black+Blue"
+   ],
+   [
+    "20:30",
+    "Capilano Canyon Lights (last entry 21:00)"
+   ],
+   [
+    "22:00",
+    "Back at the Airbnb"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "tz": "America/Vancouver",
+  "send": "07:30",
+  "title": "🚁 Day 12 · Thu 31 Dec · Helicopter ride and New Year's Eve",
+  "sleep": "North Vancouver Airbnb",
+  "ready": "OpenTable 507531 for dinner",
+  "items": [
+   [
+    "09:15",
+    "Drive to Abbotsford (~1 h 15 min)"
+   ],
+   [
+    "10:30",
+    "Check in at BC Heli Tours, 1404 Townline Road"
+   ],
+   [
+    "11:00",
+    "Helicopter ride (~2 h)"
+   ],
+   [
+    "13:00",
+    "Drive to Granville Island (~1 h)"
+   ],
+   [
+    "14:00",
+    "Late lunch at the Public Market"
+   ],
+   [
+    "14:45–17:30",
+    "Public Market, Net Loft, artisan studios; holiday lights after dark"
+   ],
+   [
+    "17:30",
+    "Coffee or a drink"
+   ],
+   [
+    "18:45",
+    "New Year's Eve dinner at The Sandbar, 1535 Johnston St"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "tz": "America/Vancouver",
+  "send": "08:30",
+  "title": "🎆 Day 13 · Fri 1 Jan · Last day and outlet shopping",
+  "sleep": "On the plane",
+  "ready": "EVA PNR FGBPWJ, Alamo 85263743",
+  "items": [
+   [
+    "Morning",
+    "Sleep in; brunch. Check out and pack the car"
+   ],
+   [
+    "If needed",
+    "If weather cancelled yesterday's helicopter ride: leave 09:45 for the 11:00 backup slot"
+   ],
+   [
+    "10:30–12:00",
+    "Lynn Canyon Park (free suspension bridge)"
+   ],
+   [
+    "12:15",
+    "Drive to Stanley Park"
+   ],
+   [
+    "13:00–14:00",
+    "Stanley Park loop, Prospect Point, seawall"
+   ],
+   [
+    "14:00",
+    "English Bay; Polar Bear Swim at 14:30"
+   ],
+   [
+    "15:30",
+    "Drive to McArthurGlen Designer Outlet, Richmond"
+   ],
+   [
+    "16:00–19:30",
+    "Outlet shopping"
+   ],
+   [
+    "19:30",
+    "Farewell dinner near the outlet"
+   ],
+   [
+    "20:45",
+    "Refuel; return the Alamo car at YVR (due 22:00); check in for EVA"
+   ],
+   [
+    "01:15",
+    "EVA Air BR 9 home; arrive Singapore 12:05 on 3 Jan"
+   ]
+  ]
+ }
+]
