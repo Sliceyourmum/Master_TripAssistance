@@ -467,7 +467,29 @@
     "18:45",
     "New Year's Eve dinner at The Sandbar, 1535 Johnston St"
    ]
-  ]
+  ],
+  "partner": {
+   "title": "✨ Day 12 · Thu 31 Dec · Surprise day",
+   "ready": "Phone charged, warm layers, and something nice for tonight",
+   "items": [
+    [
+     "Morning",
+     "Breakfast, then dress warmly; we leave at 09:15"
+    ],
+    [
+     "09:15–13:00",
+     "A surprise 🤫 (no hints!)"
+    ],
+    [
+     "Afternoon",
+     "Lunch and exploring somewhere new"
+    ],
+    [
+     "Evening",
+     "New Year's Eve dinner. Dress up a little 🥂"
+    ]
+   ]
+  }
  },
  {
   "date": "2027-01-01",
@@ -521,6 +543,50 @@
     "01:15",
     "EVA Air BR 9 home; arrive Singapore 12:05 on 3 Jan"
    ]
-  ]
+  ],
+  "partner": {
+   "items": [
+    [
+     "Morning",
+     "Sleep in; brunch. Check out and pack the car"
+    ],
+    [
+     "10:30–12:00",
+     "Lynn Canyon Park (free suspension bridge)"
+    ],
+    [
+     "12:15",
+     "Drive to Stanley Park"
+    ],
+    [
+     "13:00–14:00",
+     "Stanley Park loop, Prospect Point, seawall"
+    ],
+    [
+     "14:00",
+     "English Bay; Polar Bear Swim at 14:30"
+    ],
+    [
+     "15:30",
+     "Drive to McArthurGlen Designer Outlet, Richmond"
+    ],
+    [
+     "16:00–19:30",
+     "Outlet shopping"
+    ],
+    [
+     "19:30",
+     "Farewell dinner near the outlet"
+    ],
+    [
+     "20:45",
+     "Refuel; return the Alamo car at YVR (due 22:00); check in for EVA"
+    ],
+    [
+     "01:15",
+     "EVA Air BR 9 home; arrive Singapore 12:05 on 3 Jan"
+    ]
+   ]
+  }
  }
 ]

@@ -60,16 +60,19 @@ Until `ALLOWED_USER_IDS` is set, **anyone who finds the bot can use it**, so do 
 
 **Tip:** make a Telegram group with the two of you and add the bot. Then you both see every entry as it's logged. The bot works in private chats too, and the data is shared either way.
 
-### 5. Daily itinerary messages (just for you)
-Set `ITINERARY_USER_IDS` to **your own** Telegram ID only, so your partner doesn't see the plans:
+### 5. Daily itinerary messages
+Two settings decide who gets the plans:
 
 ```bash
-export ITINERARY_USER_IDS="111111111"
+export ITINERARY_USER_IDS="111111111"   # you: the full plan, the doc link, and look-ahead commands
+export PARTNER_USER_IDS="222222222"     # your partner: today's plan only, on the day
 ```
 
-- Each morning (06:30 local, a bit later after the aurora nights) the bot sends you that day's plan from `itinerary.json`. It switches to Pacific time automatically on 30 Dec.
-- `/plan` shows today's plan, `/tomorrow` shows tomorrow's, `/day 31` shows a given date. These commands only work for IDs in `ITINERARY_USER_IDS`, and they aren't listed in `/help`.
-- Every message links to the live itinerary doc. If plans change mid-trip, the doc is updated and is always the latest version. The morning message shows the plan as it was when you deployed.
+- Each morning (06:30 local, later after the aurora nights) the bot sends the day's plan from `itinerary.json`. It switches to Pacific time automatically on 30 Dec.
+- **You** get the full plan plus a link to the live doc. `/plan`, `/tomorrow` and `/day 31` show any day.
+- **Your partner** gets each day's plan only that morning. `/plan` shows today again; `/tomorrow` and `/day` reply "No peeking!". Her messages never include the doc link.
+- **Surprise days:** a day in `itinerary.json` can have a `"partner"` section that replaces what she sees. 31 Dec uses this: she's told when to leave and what to wear, with no mention of the helicopter or Abbotsford.
+- The morning message shows the plan as it was when you deployed. Mid-trip changes go in the doc, which only you can see.
 
 ## Where to run it during the trip
 
@@ -79,7 +82,7 @@ The bot only answers while `python bot.py` is running somewhere.
 - **A small cloud service (recommended for the trip),** such as Railway, Render or Fly.io:
   1. Upload this folder.
   2. Set the start command to `python bot.py`.
-  3. Add `BOT_TOKEN`, `ANTHROPIC_API_KEY`, `ALLOWED_USER_IDS`, `ITINERARY_USER_IDS` and `DB_PATH` as environment variables.
+  3. Add `BOT_TOKEN`, `ANTHROPIC_API_KEY`, `ALLOWED_USER_IDS`, `ITINERARY_USER_IDS`, `PARTNER_USER_IDS` and `DB_PATH` as environment variables.
   4. Point `DB_PATH` at a persistent volume (e.g. `/data/trip_budget.db`). Otherwise the data is lost on every redeploy.
 - **A Raspberry Pi or home server** that stays on.
 
